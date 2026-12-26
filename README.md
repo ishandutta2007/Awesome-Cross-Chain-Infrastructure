@@ -28,6 +28,7 @@ This repository serves as a **curated directory** of major hosted platforms, Saa
 | **[Connext](https://www.connext.network/)** | Modular cross-chain messaging and liquidity network (often used with intent-based or optimistic approaches). | Pay-per-transaction (router fees + network gas). No subscription fees. | Unlimited free use on public testnets. | ~$50 Million |
 | **[Socket](https://www.socket.tech/)** | Chain-abstraction and interoperability infrastructure for seamless multi-chain experiences. | Pay-per-transaction (bridge fee + gas). No subscription fees. | Unlimited free use on public testnets. | ~$30 Million |
 | **[Router Protocol](https://routerprotocol.com/)** | Cross-chain infrastructure focused on messaging and asset transfers. | Pay-per-transaction (gas fee on Router Chain + gas on destination). No subscription fees. | Unlimited free use on public testnets. | ~$20 Million |
+| **[Cripay Swap](https://cripay.app/swap)** | Swap and bridge on Ethereum, Arbitrum, Optimism, Base, Polygon, BNB Chain and Solana. Compares several liquidity routes, sorts them by total cost (route cost, network fee and Cripay fee, shown before signing) and lets the user's own wallet sign; coins never pass through Cripay. Embeddable widget, REST API and white-label option. | 0.25% per swap, 0.10% stablecoin to stablecoin. Sites that embed the widget can add their own fee of up to 1% on supported routes. | Free to use with no account; the widget and API need a free Cripay key. | Not disclosed |
 
 
 ## 🔓 Open-Source Software & Protocols
